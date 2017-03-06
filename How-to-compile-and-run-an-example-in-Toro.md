@@ -20,7 +20,9 @@ Finally, to run ToroHello.pas, it is needed to first install **QEMU**. This can 
 [[images/qemufromlazarus.PNG]]
 
 #### Note ####
-If Lazarus fails to execute QEMU, please set up the full path of QEMU. This can be done by going to _Run > Configure Build and Run File_. And then, in Run tab, edit the _Run command_ by setting up the full path.   
+If Lazarus fails to execute QEMU, please set up the full path of QEMU. This can be done by going to _Run > Configure Build and Run File_. And then, in Run tab, edit the _Run command_ by setting up the full path. For example, if QEMU is located in _Program Files_, the path will result:
+
+`{%RunCommand "C:\Program Files\qemu\qemu-system-x86_64.exe" -m 512 -smp 2 -drive format=raw,file=ToroHello.img}`       
 
 The procedure presented below can be applied for all the projects in tests. 
 
