@@ -33,8 +33,9 @@ The projects _ToroPing.lpi_ and _ToroHttp.lpi_ present the use of the Toro stack
 
 This configures the host IP as `192.100.200.10`. The IP of Toro VM is static to `192.100.200.100`. For the example ToroPing.lpi, it could be possible that the Firewall blocks the ICMP packets to host. In that case, it is needed to disable the Firewall to make the example works. 
 
-### Note for Filesystem examples ###
-TODO
+#### Note for Filesystem examples ####
+_TODO_
+
 ### Using command line ###
 In windows, we base on **Git Bash for Windows** to compile torokernel examples from the command line. First step is to get Git Bash for Windows from [here](https://git-for-windows.github.io/). Then, it is need to download **FPC** ([here](ftp://freepascal.dfmk.hu/pub/lazarus/releases/Lazarus%20Windows%2064%20bits/Lazarus%201.6.2/) you can download the fpc that is included into Lazarus) and **QEMU** (https://qemu.weilnetz.de/w64/). Once everything is installed, we have to first compile **Build**. To do so, we do **Make** in `torokernel/tests` directory. Finally, to compile and run the examples we base on _CloudIt.sh_. For example, to compile and run _ToroHello.pas_, we do:
 
