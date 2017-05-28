@@ -27,14 +27,31 @@ If Lazarus fails to execute QEMU, please set up the full path of QEMU. This can 
 The procedure presented below can be applied for all the projects in tests. 
 
 #### Note for network examples ####
-The projects _ToroPing.lpi_ and _ToroHttp.lpi_ present the use of the Toro stack tcp. To run these examples, it is need to first install a **TAP vpn** device and name it **TAP2**. To do so, download **openvpn** from [here](http://swupdate.openvpn.net/privatetunnel/client/privatetunnel-win-2.8.exe). After installed, it is need to set up the adapter properties as follows:
+The projects _ToroPing.lpi_ and _ToroHttp.lpi_ presents the use of the Toro stack tcp. To run these examples, it is need to first install a **TAP vpn** device and name it **TAP2**. To do so, download **openvpn** from [here](http://swupdate.openvpn.net/privatetunnel/client/privatetunnel-win-2.8.exe). After installed, it is need to set up the adapter properties as follows:
 
 [[images/ip-config.png]]   
 
 This configures the host IP as `192.100.200.10`. The IP of Toro VM is static to `192.100.200.100`. For the example ToroPing.lpi, it could be possible that the Firewall blocks the ICMP packets to host. In that case, it is needed to disable the Firewall to make the example works. 
 
 #### Note for Filesystem examples ####
-_TODO_
+The project _TorowithFileSystem.pas_ illustrates the use of the Toro Virtual Filesystem. 
+The example is very simple: it is a http server that read the file index.html from a ext2 filesystem. 
+The example is based on an ext2 image named _ToroFiles.img_ that can be found in the test directory. 
+This image contains a file named _index.html_ which is used as the main page for a web server. 
+To create and populate ext2 image on Windows 10, the repository provides a compiled version of _genext2fs_.
+This tool enables 1) to create an ext2 image and 2) to populate it.
+To illustrate the use of _genext2fs_, we first create a directory named _ToroFiles_ which contains:
+./web
+./web/index.html
+Then, we use _genext2fs_ to create an ext2 image and we populate it with the _ToroFiles_ directory. 
+Note that program must be executed inside the directory ToroFiles:   
+`../genext2fs.exe -v -d ../ToroFiles -b 8192 ../ToroFiles.img` 
+The command generates a 8MB image named _ToroFiles.img_ that contains the files in the directory _ToroFiles_.
+To check if the files are correctlty set up, we can compile and run the project _TorowithFileSystem.pas_ and access to 192.100.200.100 from a web browser.
+If everything went well, it should show the content of index.html previously generated. 
+
+
+    
 
 ### Using command line ###
 In windows, we base on **Git Bash for Windows** to compile torokernel examples from the command line. First step is to get Git Bash for Windows from [here](https://git-for-windows.github.io/). Then, it is need to download **FPC** ([here](ftp://freepascal.dfmk.hu/pub/lazarus/releases/Lazarus%20Windows%2064%20bits/Lazarus%201.6.2/) you can download the fpc that is included into Lazarus) and **QEMU** (https://qemu.weilnetz.de/w64/). Once everything is installed, we have to first compile **Build**. To do so, we do **Make** in `torokernel/tests` directory. Finally, to compile and run the examples we base on _CloudIt.sh_. For example, to compile and run _ToroHello.pas_, we do:
