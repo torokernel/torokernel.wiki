@@ -34,12 +34,8 @@ The projects _ToroPing.lpi_ and _ToroHttp.lpi_ presents the use of the Toro stac
 This configures the host IP as `192.100.200.10`. The IP of Toro VM is static to `192.100.200.100`. For the example ToroPing.lpi, it could be possible that the Firewall blocks the ICMP packets to host. In that case, it is needed to disable the Firewall to make the example works. 
 
 #### Note for Filesystem examples ####
-The project _TorowithFileSystem.pas_ illustrates the use of the Toro Virtual Filesystem. 
-The example is very simple: it is a http server that read the file index.html from a ext2 filesystem. 
-The example is based on an ext2 image named _ToroFiles.img_ that can be found in the test directory. 
-This image contains a file named _index.html_ which is used as the main page for a web server. 
-To create and populate ext2 image on Windows 10, the repository provides a compiled version of _genext2fs_.
-This tool enables 1) to create an ext2 image and 2) to populate it.
+The project _TorowithFileSystem.pas_ illustrates the use of the **Toro Virtual Filesystem**. It is a http server that read the index.html from a ext2 filesystem when it is requested by a client. The example is based on an Ext2 image named _ToroFiles.img_ that can be found in the test directory. This image contains a file named _index.html_ which is used as the main page for a web server. 
+To easy the creation and population of Ext2 images on Windows 10, the repository provides a compiled version of _genext2fs_. This tool enables to create an ext2 image and to populate it.
 To illustrate the use of _genext2fs_, we first create a directory named _ToroFiles_ which contains:
 ./web
 ./web/index.html
