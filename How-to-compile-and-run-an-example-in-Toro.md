@@ -36,19 +36,14 @@ This configures the host IP as `192.100.200.10`. The IP of Toro VM is static to 
 #### Note for Filesystem examples ####
 The project _TorowithFileSystem.pas_ illustrates the use of the **Toro Virtual Filesystem**. It is a http server that read _index.html_ from a Ext2 filesystem when it is requested by a client. The example is based on an Ext2 image named _ToroFiles.img_ that can be found in the test directory. This image contains a file named _index.html_ which is used as the main page for a web server. 
 
-To easy the creation and population of Ext2 images on Windows 10, the repository provides a compiled version of _genext2fs_. This tool enables to create an Ext2 image and to populate it.
+To easy the creation and population of Ext2 images on Windows 10, the repository provides the script __Populate.ToroFiles.cmd_. This script is based on _genext2fs_ which is a tool that enables to create an Ext2 image and to populate it.
 
-To illustrate the use of _genext2fs_, we first create a directory named _ToroFiles_ which contains:
+To illustrate the use of _Populate.ToroFiles.cmd_, we first create a directory named _ToroFiles_ which contains:
 ./web
 ./web/index.html
-Then, we use _genext2fs_ to create an ext2 image and we populate it with the _ToroFiles_ directory. Note that program must be executed inside the directory ToroFiles:
-   
-`../genext2fs.exe -v -d ../ToroFiles -b 8192 ../ToroFiles.img` 
+Then, we invoke the script _Populate.ToroFiles.cmd_ to create an ext2 image and we populate it with the _ToroFiles_ directory.
 
-The command generates a 8MB image named _ToroFiles.img_ that contains the files in the directory _ToroFiles_. To check if the files are correctly set up, we can compile and run the project _TorowithFileSystem.pas_ and access to 192.100.200.100 from a web browser. If everything went well, it should show the content of index.html previously generated. 
-
-
-    
+This script generates a 8MB image named _ToroFiles.img_ that contains the files in the directory _ToroFiles_. To check if the files are correctly set up, we can compile and run the project _TorowithFileSystem.pas_ and access to 192.100.200.100 from a web browser. If everything went well, it should show the content of index.html previously generated. 
 
 ### Using command line ###
 In windows, we base on **Git Bash for Windows** to compile torokernel examples from the command line. First step is to get Git Bash for Windows from [here](https://git-for-windows.github.io/). Then, it is need to download **FPC** ([here](ftp://freepascal.dfmk.hu/pub/lazarus/releases/Lazarus%20Windows%2064%20bits/Lazarus%201.6.2/) you can download the fpc that is included into Lazarus) and **QEMU** (https://qemu.weilnetz.de/w64/). Once everything is installed, we have to first compile **Build**. To do so, we do **Make** in `torokernel/tests` directory. Finally, to compile and run the examples we base on _CloudIt.sh_. For example, to compile and run _ToroHello.pas_, we do:
