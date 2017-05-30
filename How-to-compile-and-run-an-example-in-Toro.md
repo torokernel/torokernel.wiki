@@ -39,8 +39,11 @@ The project _TorowithFileSystem.pas_ illustrates the use of the **Toro Virtual F
 To easy the creation and population of Ext2 images on Windows 10, the repository provides the script __Populate.ToroFiles.cmd_. This script is based on _genext2fs_ which is a tool that enables to create an Ext2 image and to populate it.
 
 To illustrate the use of _Populate.ToroFiles.cmd_, we first create a directory named _ToroFiles_ which contains:
+
 ./web
+
 ./web/index.html
+
 Then, we invoke the script _Populate.ToroFiles.cmd_ to create an ext2 image and we populate it with the _ToroFiles_ directory.
 
 This script generates a 8MB image named _ToroFiles.img_ that contains the files in the directory _ToroFiles_. To check if the files are correctly set up, we can compile and run the project _TorowithFileSystem.pas_ and access to 192.100.200.100 from a web browser. If everything went well, it should show the content of index.html previously generated. 
