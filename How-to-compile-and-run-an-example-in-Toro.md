@@ -54,8 +54,6 @@ In windows, we base on **Git Bash for Windows** to compile torokernel examples f
 This will compiles ToroHello.pas, and then execute QEMU VM which will run the example. This procedure is the same for the others examples.   
 
 ## Linux Users ##
-# Under Construction #
-
 This procedure is for compiling Toro in Ubuntu Xenial (64 bits) by using wine:
  
 `sudo dpkg --add-architecture i386`
