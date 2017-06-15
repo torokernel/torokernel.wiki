@@ -54,4 +54,23 @@ In windows, we base on **Git Bash for Windows** to compile torokernel examples f
 This will compiles ToroHello.pas, and then execute QEMU VM which will run the example. This procedure is the same for the others examples.   
 
 ## Linux Users ##
-_TODO_
+# Under Construction #
+
+This procedure is for compiling Toro in Ubuntu Xenial (64 bits) by using wine:
+ 
+`sudo dpkg --add-architecture i386`
+`sudo apt-get update` 
+`sudo apt-get install xvfb wine`
+
+Then get the lazarus installer for Win64. 
+
+`Xvfb :99.0 &`
+`wineboot -i`
+`winetricks -q corefonts`
+
+Then, install lazarus: 
+`DISPLAY=:99.0 wine lazarus.exe /VERYSILENT /DIR="c:\\lazarus"`
+
+Once installed, it could be needed to install kvm to run toro:
+
+`sudo apt-get install qemu-kvm libvirt-bin ubuntu-vm-builder bridge-utils`
