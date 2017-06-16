@@ -46,15 +46,13 @@ To illustrate the use of _Populate.ToroFiles.cmd_, we first create a directory n
 
 Then, we invoke the script _Populate.ToroFiles.cmd_ to create an ext2 image and populate it with the _ToroFiles_ directory. This script generates a 8MB image named _ToroFiles.img_ that contains the files in the directory _ToroFiles_. To check if the files are correctly set up, we can compile and run the project _TorowithFileSystem.pas_ and access to 192.100.200.100 from a web browser. If everything went well, it should show the content of index.html previously generated. 
 
-## Compiling Toro in Linux Ubuntu by using Wine ##
-This procedure is for compiling Toro in Ubuntu Xenial (64 bits) by using wine:
- 
+## Linux Users ##
+This procedure is to compile the example  in Ubuntu Xenial (64 bits) by using wine: 
 `sudo dpkg --add-architecture i386`
 `sudo apt-get update` 
 `sudo apt-get install xvfb wine`
 
-Then get the lazarus installer for Win64. 
-
+Then get the lazarus installer for Win64: 
 `Xvfb :99.0 &`
 `wineboot -i`
 `winetricks -q corefonts`
@@ -63,5 +61,4 @@ Then, install lazarus:
 `DISPLAY=:99.0 wine lazarus.exe /VERYSILENT /DIR="c:\\lazarus"`
 
 Once installed, it could be needed to install kvm to run toro:
-
 `sudo apt-get install qemu-kvm libvirt-bin ubuntu-vm-builder bridge-utils`
