@@ -48,17 +48,21 @@ Then, we invoke the script _Populate.ToroFiles.cmd_ to create an ext2 image and 
 
 ## Linux Users ##
 This procedure is to compile the example  in Ubuntu Xenial (64 bits) by using wine: 
+
 `sudo dpkg --add-architecture i386`
 `sudo apt-get update` 
 `sudo apt-get install xvfb wine`
 
 Then get the lazarus installer for Win64: 
+
 `Xvfb :99.0 &`
 `wineboot -i`
 `winetricks -q corefonts`
 
 Then, install lazarus: 
+
 `DISPLAY=:99.0 wine lazarus.exe /VERYSILENT /DIR="c:\\lazarus"`
 
 Once installed, it could be needed to install kvm to run toro:
+
 `sudo apt-get install qemu-kvm libvirt-bin ubuntu-vm-builder bridge-utils`
