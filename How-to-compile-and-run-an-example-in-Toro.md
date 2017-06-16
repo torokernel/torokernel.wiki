@@ -47,19 +47,21 @@ To illustrate the use of _Populate.ToroFiles.cmd_, we first create a directory n
 Then, we invoke the script _Populate.ToroFiles.cmd_ to create an ext2 image and populate it with the _ToroFiles_ directory. This script generates a 8MB image named _ToroFiles.img_ that contains the files in the directory _ToroFiles_. To check if the files are correctly set up, we can compile and run the project _TorowithFileSystem.pas_ and access to 192.100.200.100 from a web browser. If everything went well, it should show the content of index.html previously generated. 
 
 ## Linux Users ##
-This procedure is to compile the example  in Ubuntu Xenial (64 bits) by using wine: 
+This procedure is to compile the tests in Ubuntu Xenial (64 bits). To do this, we base on Wine and the Lazarus version that you can download in the section above. First, we install Wine:    
 
 `sudo dpkg --add-architecture i386`
+
 `sudo apt-get update` 
+
 `sudo apt-get install xvfb wine`
 
-Then get the lazarus installer for Win64: 
-
 `Xvfb :99.0 &`
+
 `wineboot -i`
+
 `winetricks -q corefonts`
 
-Then, install lazarus: 
+Second, we download and install Lazarus (we called lazarus.exe): 
 
 `DISPLAY=:99.0 wine lazarus.exe /VERYSILENT /DIR="c:\\lazarus"`
 
