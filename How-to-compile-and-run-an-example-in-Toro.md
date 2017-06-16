@@ -46,13 +46,6 @@ To illustrate the use of _Populate.ToroFiles.cmd_, we first create a directory n
 
 Then, we invoke the script _Populate.ToroFiles.cmd_ to create an ext2 image and populate it with the _ToroFiles_ directory. This script generates a 8MB image named _ToroFiles.img_ that contains the files in the directory _ToroFiles_. To check if the files are correctly set up, we can compile and run the project _TorowithFileSystem.pas_ and access to 192.100.200.100 from a web browser. If everything went well, it should show the content of index.html previously generated. 
 
-### Using command line ###
-In windows, we base on **Git Bash for Windows** to compile torokernel examples from the command line. First step is to get Git Bash for Windows from [here](https://git-for-windows.github.io/). Then, it is need to download **FPC** ([here](ftp://freepascal.dfmk.hu/pub/lazarus/releases/Lazarus%20Windows%2064%20bits/Lazarus%201.6.2/) you can download the fpc that is included into Lazarus) and **QEMU** (https://qemu.weilnetz.de/w64/). Once everything is installed, we have to first compile **Build**. To do so, we do **Make** in `torokernel/tests` directory. Finally, to compile and run the examples we base on _CloudIt.sh_. For example, to compile and run _ToroHello.pas_, we do:
-
-`./CloudIt.sh ToroHello`
-
-This will compiles ToroHello.pas, and then execute QEMU VM which will run the example. This procedure is the same for the others examples.   
-
 ## Compiling Toro in Linux Ubuntu by using Wine ##
 This procedure is for compiling Toro in Ubuntu Xenial (64 bits) by using wine:
  
