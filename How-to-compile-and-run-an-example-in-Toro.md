@@ -61,7 +61,7 @@ This procedure is to compile the tests in Ubuntu Xenial (64 bits). To do this, w
 
 `winetricks -q corefonts`
 
-Second, we download and install Lazarus (we called lazarus.exe): 
+Second, we download and install Lazarus (Here I renamed the installer as lazarus.exe): 
 
 `DISPLAY=:99.0 wine lazarus.exe /VERYSILENT /DIR="c:\\lazarus"`
 
