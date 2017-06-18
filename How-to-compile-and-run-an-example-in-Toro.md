@@ -69,7 +69,11 @@ Once installed, it could be needed to install kvm to run toro:
 
 `sudo apt-get install qemu-kvm libvirt-bin ubuntu-vm-builder bridge-utils`
 
-Finally, we have to clone toro repository and use the script `tests/CloudIt.sh` to run the examples. Before to do this, the script must be edited to set up the correct path to lazarus.exe. Then, we have to invoke the script to the right parameters. For example, to compile and run ToroHello we do:
+Finally, we have to clone toro repository and use the script `tests/CloudIt.sh` to run the examples. This work is still experimental so we clone from the work-in-progress branch.  
+
+`git clone git@github.com:MatiasVara/torokernel.git -b toroonkvm`
+
+Before to do this, the script must be edited to set up the correct path to lazarus.exe. Then, we have to invoke the script to the right parameters. For example, to compile and run ToroHello we do:
 
 `./CloudIt.sh ToroHello`
 
