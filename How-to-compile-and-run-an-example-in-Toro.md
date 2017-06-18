@@ -71,7 +71,7 @@ Once installed, it could be needed to install kvm to run toro:
 
 Finally, we have to clone toro repository and use the script `tests/CloudIt.sh` to run the examples. This work is still experimental so we clone from the work-in-progress branch.  
 
-`git clone git@github.com:MatiasVara/torokernel.git -b toroonkvm`
+`git clone  -b toroonkvm git@github.com:MatiasVara/torokernel.git`
 
 Before to do this, the script must be edited to set up the correct path to lazarus.exe. Then, we have to invoke the script to the right parameters. For example, to compile and run ToroHello we do:
 
