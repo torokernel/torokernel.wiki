@@ -1,4 +1,10 @@
 ## Report a Bug ##
+* To report an issue please follow instruction in https://help.github.com/articles/creating-an-issue/,
+* Title of the issue must briefly describe the problem, 
+* Body should detail what is the issue and how can be reproduced, 
+* Attach the Toro image if it is possible,
+* Attach the code where is the issue if it is possible,
+* The issue will be reviewed by one of the maintainer.  
 
 ## Submission by email ##
 * Submit the unit/file you modified by mail as attachment,
