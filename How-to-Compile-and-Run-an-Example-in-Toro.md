@@ -46,9 +46,6 @@ To illustrate the use of _Populate.ToroFiles.cmd_, we first create a directory n
 
 Then, we invoke the script _Populate.ToroFiles.cmd_ to create an ext2 image and populate it with the _ToroFiles_ directory. This script generates a 8MB image named _ToroFiles.img_ that contains the files in the directory _ToroFiles_. To check if the files are correctly set up, we can compile and run the project _TorowithFileSystem.pas_ and access to 192.100.200.100 from a web browser. If everything went well, it should show the content of index.html previously generated. 
 
-## Deploy a Toro test in a Cloud ##
-TODO
-
 ## Linux Users ##
 This procedure is to compile the tests in Ubuntu Xenial (64 bits). We base on Wine and the Lazarus version that you can download in the section above. First, we install Wine:    
 
@@ -82,3 +79,5 @@ Before to do this, the script must be edited to set up the correct path to lazar
 
 This will compile the example and then create a guest in KVM from the corresponding image. 
   
+## Deploy a Toro test in a Cloud ##
+TODO
