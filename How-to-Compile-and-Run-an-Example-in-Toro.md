@@ -79,5 +79,5 @@ Before to do this, the script must be edited to set up the correct path to lazar
 
 This will compile the example and then create a guest in KVM from the corresponding image. 
   
-## Deploy a Toro test in a Cloud ##
+## Deploy a Toro example in a Cloud ##
 TODO
