@@ -78,6 +78,3 @@ The script `test/CloudIt.sh` must be edited to set up the correct path to lazaru
 `./CloudIt.sh ToroHello`
 
 This will compile the example and then create a guest in KVM with the corresponding image. 
-  
-## Deploy a Toro example in a Cloud ##
-TODO
