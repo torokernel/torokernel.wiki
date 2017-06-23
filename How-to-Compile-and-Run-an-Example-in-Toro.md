@@ -73,11 +73,11 @@ Finally, we have to clone toro repository and use the script `tests/CloudIt.sh` 
 
 `git clone  -b toroonkvm git@github.com:MatiasVara/torokernel.git`
 
-Before to do this, the script must be edited to set up the correct path to lazarus.exe. Then, we have to invoke the script to the right parameters. For example, to compile and run ToroHello we do:
+The script `test/CloudIt.sh` must be edited to set up the correct path to lazarus.exe. Then, we have to invoke the script to the right parameters. For example, to compile and run ToroHello we do:
 
 `./CloudIt.sh ToroHello`
 
-This will compile the example and then create a guest in KVM from the corresponding image. 
+This will compile the example and then create a guest in KVM with the corresponding image. 
   
 ## Deploy a Toro example in a Cloud ##
 TODO
