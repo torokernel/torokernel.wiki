@@ -47,7 +47,7 @@ To illustrate the use of _Populate.ToroFiles.cmd_, we first create a directory n
 Then, we invoke the script _Populate.ToroFiles.cmd_ to create an ext2 image and populate it with the _ToroFiles_ directory. This script generates a 8MB image named _ToroFiles.img_ that contains the files in the directory _ToroFiles_. To check if the files are correctly set up, we can compile and run the project _TorowithFileSystem.pas_ and access to 192.100.200.100 from a web browser. If everything went well, it should show the content of index.html previously generated. 
 
 ## Linux Users ##
-This procedure is to compile the tests in Ubuntu Xenial (64 bits). We base on Wine and the Lazarus version that you can download in the section above. First, we install Wine:    
+This procedure explains how to compile Toro tests in Ubuntu Xenia (64 bits). To compile the tests, we base on **Wine** and **Lazarus**. You can find the link to download Lazarus in the section above. First, we install Wine:    
 
 `sudo dpkg --add-architecture i386`
 
@@ -61,11 +61,11 @@ This procedure is to compile the tests in Ubuntu Xenial (64 bits). We base on Wi
 
 `winetricks -q corefonts`
 
-Second, we download and install Lazarus (Here I renamed the installer as lazarus.exe): 
+Second, we download and install Lazarus (Here I renamed the installer as **lazarus.exe**): 
 
 `DISPLAY=:99.0 wine lazarus.exe /VERYSILENT /DIR="c:\\lazarus"`
 
-Once installed, we install kvm to run toro:
+Once installed, we install KVM to run toro:
 
 `sudo apt-get install qemu-kvm libvirt-bin ubuntu-vm-builder bridge-utils`
 
@@ -73,8 +73,8 @@ Finally, we have to clone toro repository and use the script `tests/CloudIt.sh` 
 
 `git clone  -b toroonkvm git@github.com:MatiasVara/torokernel.git`
 
-The script `test/CloudIt.sh` must be edited to set up the correct path to lazarus.exe. Then, we have to invoke the script to the right parameters. For example, to compile and run ToroHello we do:
+Note that the script `test/CloudIt.sh` must be edited to set up the correct path to lazarus.exe. Then, we have to invoke the script with the right parameters. For example, to compile and run ToroHello we do:
 
 `./CloudIt.sh ToroHello`
 
-This will compile the example and then create a guest in KVM with the corresponding image. 
+This will compile the example and then create a guest in KVM with the corresponding image.  
