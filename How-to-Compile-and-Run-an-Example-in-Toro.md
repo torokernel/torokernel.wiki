@@ -78,3 +78,6 @@ Note that the script `test/CloudIt.sh` must be edited to set up the correct path
 `./CloudIt.sh ToroHello`
 
 This will compile the example and then create a guest in KVM with the corresponding image.  
+
+### Networking on KVM ###
+TODO
