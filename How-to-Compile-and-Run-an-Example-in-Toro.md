@@ -65,7 +65,7 @@ We then download and install Lazarus (Here I renamed the installer as **lazarus.
 
 `DISPLAY=:99.0 wine lazarus.exe /VERYSILENT /DIR="c:\\lazarus"`
 
-Once installed, we install KVM:
+This installs Lazarus in `c:\lazarus`. Once installed, we install KVM and the bridge utilities:
 
 `sudo apt-get install qemu-kvm libvirt-bin ubuntu-vm-builder bridge-utils`
 
@@ -73,7 +73,7 @@ Finally, we have to clone toro repository and use the script `tests/CloudIt.sh` 
 
 `git clone  -b toroonkvm git@github.com:MatiasVara/torokernel.git`
 
-Note that the script `test/CloudIt.sh` must be edited to set up the correct path to lazarus.exe. Then, we have to invoke the script with the right parameters. For example, to compile and run ToroHello we do:
+Note that the script `test/CloudIt.sh` must be edited to set up the correct path to lazarus.exe. Then, we have to invoke the script with the correct parameters. For example, to compile and run ToroHello we do:
 
 `./CloudIt.sh ToroHello`
 
