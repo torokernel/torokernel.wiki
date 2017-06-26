@@ -77,7 +77,17 @@ Note that the script `test/CloudIt.sh` must be edited to set up the correct path
 
 `./CloudIt.sh ToroHello`
 
-This will compile the example and then create a guest in KVM with the corresponding image.  
+This will compile ToroHello and then create a guest in KVM with the corresponding image. The script set up the console by using vnc at port 590x of host. If there is only one guest the port will be 5901. To make the VNC to listen in all interfaces, edit `/etc/libvirt/qemu.conf` and uncomment `vnc_listen = "0.0.0.0"`. 
+If compilation sucess, the script returns with a serial connection to the guest.
+
+`Domain installation still in progress. Waiting for installation to complete.
+Connected to domain ToroHello
+Escape character is ^]
+26/06/2017-21:56:18 CPU0 Thread#0 Initialization of debugging console.`
+
+To escape from the serial console press ^].
+   
+Note: If you face the issue `could not open disk image : Permission denied`, edit `/etc/libvirt/qemu.conf` and uncomment user/group to work as `root`, then restart libvirtd. For more details see https://github.com/jedi4ever/veewee/issues/996
 
 ### Networking on KVM ###
 TODO
