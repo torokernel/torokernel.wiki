@@ -77,8 +77,9 @@ Note that the script `test/CloudIt.sh` must be edited to set up the correct path
 
 `./CloudIt.sh ToroHello`
 
-This will compile ToroHello and then create a guest in KVM with the corresponding image. The script set up the console by using vnc at port 590x of host. If there is only one guest the port will be 5901. To make the VNC to listen in all interfaces, edit `/etc/libvirt/qemu.conf` and uncomment `vnc_listen = "0.0.0.0"`. 
-If compilation sucess, the script returns with a serial connection to the guest.
+This will compile ToroHello and then create a guest in KVM with the corresponding image. The script set up the console by using vnc at port 590x of host. If there is only one guest the port will be 5901. To make the VNC to listen in all interfaces, edit `/etc/libvirt/qemu.conf` and uncomment `vnc_listen = "0.0.0.0"`. This will make possible to get the guest console from a remote host by using the ip of the host.  
+
+If compilation success, the script returns serial connection to the guest as is shown in the follow:
 
 `Domain installation still in progress. Waiting for installation to complete.
 Connected to domain ToroHello
