@@ -90,7 +90,7 @@ Escape character is ^]
 
 To escape from the serial console press ^].
    
-**Note1:** If you want to run the guest without recompiling the application just add:
+**Note1:** If you want to run the guest without recompiling the application just add the onlykvm option:
 
 `./CloudIt.sh ToroHello onlykvm`
 
