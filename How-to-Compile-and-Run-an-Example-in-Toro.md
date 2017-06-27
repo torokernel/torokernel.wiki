@@ -90,11 +90,11 @@ Escape character is ^]
 
 To escape from the serial console press ^].
    
-Note1: If you want to run the guest without recompiling the application just add:
+**Note1:** If you want to run the guest without recompiling the application just add:
 
 `./CloudIt.sh ToroHello onlykvm`
 
-Note2: If you face the issue `could not open disk image : Permission denied`, edit `/etc/libvirt/qemu.conf` and uncomment user/group to work as `root`, then restart libvirtd. For more details see https://github.com/jedi4ever/veewee/issues/996
+**Note2: **If you face the issue `could not open disk image : Permission denied`, edit `/etc/libvirt/qemu.conf` and uncomment user/group to work as `root`, then restart libvirtd. For more details see https://github.com/jedi4ever/veewee/issues/996
 
 ### Networking on KVM ###
 TODO
