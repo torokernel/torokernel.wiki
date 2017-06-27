@@ -109,7 +109,7 @@ This command creates a network named `toronetwork` and a bridge named `toro-brid
 To connect guest to outside, we base on nat forwarding which allows to redirect traffic from host's ports to guest's ports. You can find more information in http://wiki.libvirt.org/page/Networking#Forwarding_Incoming_Connections and in https://jamielinux.com/docs/libvirt-networking-handbook/nat-based-network.html. 
 To ease the set up of port forwarding, we provide the file `tests/hook-qemu`. This is an script that will run when the guest **TorowithFileSystem** is started and it forwards the port 80 of host to port 80 of guest. This script can be edited and extended to other guests. To install it, execute this in `tests/` directory.     
     
-`cp tests/hook-qemu /etc/libvirt/hooks/qemu`
+`cp hook-qemu /etc/libvirt/hooks/qemu`
 
 `chmod +x /etc/libvirt/hooks/qemu`
 
