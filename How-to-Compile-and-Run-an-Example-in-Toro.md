@@ -103,4 +103,14 @@ This section explains how to create a private network in which the guest and the
 
 `virsh net-create toro-kvm-network`
 
-This command creates a network named `toronetwork` and a bridge named `toro-bridge`. This command is not persistent so it must be executed after a reboot. Networking can be tested by running the example TorowithFileSystem as we did with ToroHello. If we open `TorowithFileSystem.kvm`, we will see something like this `--network=bridge:toro-bridge,model=e1000` which tells KVM to connect to the bridge by using a **e1000** network card. The guest can be found in 192.100.200.100. This ip is static and can be changed by editing `TorowithFilesystem.pas`.         
+This command creates a network named `toronetwork` and a bridge named `toro-bridge`. This command is not persistent so it must be executed after a reboot. Networking can be tested by running the example TorowithFileSystem as we did with ToroHello. If we open `TorowithFileSystem.kvm`, we will see something like this `--network=bridge:toro-bridge,model=e1000` which tells KVM to connect to the bridge by using a **e1000** network card. The guest can be found in 192.100.200.100. This ip is static and can be changed by editing `TorowithFilesystem.pas`. 
+
+#### Port forwarding ####
+To connect guest to outside world, in Toro, we base on nat forwarding which allows to redirect traffic from host's ports to guest's ports. More information can be found in http://wiki.libvirt.org/page/Networking#Forwarding_Incoming_Connections. 
+Toro provides the file `tests/hook-qemu` to ease the set up of port forwarding. More precisely, this is an script that will run when the guest TorowithFileSystem is started and it forwards the port 80 of host to port 80 of guest. This script can be edited and extended to other guests. To install it, execute this in `tests/` directory.     
+    
+`cp tests/hook-qemu /etc/libvirt/hooks/qemu`
+
+`chmod +x /etc/libvirt/hooks/qemu`
+
+Then, restart the `libvirtd` service and start the guest.
