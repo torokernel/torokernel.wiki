@@ -103,4 +103,4 @@ This section explains how to create a private network in which the guest and the
 
 `virsh net-create toro-kvm-network`
 
-This command creates a network named `toronetwork` and a bridge named `toro-bridge`. This command is not persistent so it must be executed after a reboot. Networking can be tested by running the example TorowithFileSystem as we did with ToroHello. If we open TorowithFileSystem.kvm, we will see something like this `--network=bridge:toro-bridge,model=e1000` which tells KVM to connect to the bridge by using a **e1000** network card.        
+This command creates a network named `toronetwork` and a bridge named `toro-bridge`. This command is not persistent so it must be executed after a reboot. Networking can be tested by running the example TorowithFileSystem as we did with ToroHello. If we open `TorowithFileSystem.kvm`, we will see something like this `--network=bridge:toro-bridge,model=e1000` which tells KVM to connect to the bridge by using a **e1000** network card. The guest can be found in 192.100.200.100. This ip is static and can be changed by editing `TorowithFilesystem.pas`.         
