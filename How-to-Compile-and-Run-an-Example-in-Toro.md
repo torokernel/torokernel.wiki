@@ -113,4 +113,4 @@ To ease the set up of port forwarding, we provide the file `tests/hook-qemu`. Th
 
 `chmod +x /etc/libvirt/hooks/qemu`
 
-Then, restart the `libvirtd` service and start the guest.
+Then, restart the service by doing `service libvirtd restart` and start the guest.
