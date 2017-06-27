@@ -88,13 +88,19 @@ Connected to domain ToroHello
 Escape character is ^]
 26/06/2017-21:56:18 CPU0 Thread#0 Initialization of debugging console.`
 
-To escape from the serial console press ^].
-   
-**Note1:** If you want to run the guest without recompiling the application just add the onlykvm option:
+To escape from the serial console press `^]`.
+
+**Note0:** When CloudIt is used, the script looks for a .kvm file to get the parameters to pass to kvm. These parameters are memory, number of cpus, network card, etc.
+
+**Note1:** If you want to run the guest without recompiling the application just add the **onlykvm** option:
 
 `./CloudIt.sh ToroHello onlykvm`
 
 **Note2:** If you face the issue `could not open disk image : Permission denied`, edit `/etc/libvirt/qemu.conf` and uncomment user/group to work as `root`, then restart libvirtd. For more details see https://github.com/jedi4ever/veewee/issues/996
 
 ### Networking on KVM ###
-TODO
+This section explains how to create a private network in which the guest and the host are connected. To do so, it is needed to have installed bridge-utils. Then, execute the following command in `tests` directory:
+
+`virsh net-create toro-kvm-network`
+
+This command creates a network named `toronetwork` and a bridge named `toro-bridge`. This command is not persistent so it must be executed after a reboot. Networking can be tested by running the example TorowithFileSystem as we did with ToroHello. If we open TorowithFileSystem.kvm, we will see something like this `--network=bridge:toro-bridge,model=e1000` which tells KVM to connect to the bridge by using a **e1000** network card.        
