@@ -99,7 +99,7 @@ To escape from the serial console press `^]`.
 **Note2:** If you face the issue `could not open disk image : Permission denied`, edit `/etc/libvirt/qemu.conf` and uncomment user/group to work as `root`, then restart libvirtd. For more details see https://github.com/jedi4ever/veewee/issues/996
 
 ### Note for Filesystem examples ###
-To easy the creation and population of Ext2 images on Linux the repository provides the script __Populate.ToroFiles.sh. This script is based on _genext2fs_ which is a tool that enables to create an Ext2 image and to populate it. To generate a ToroFiles.img, please see the procedure in the section above.  
+To easy the creation and population of Ext2 images on Linux the repository provides the script __Populate.ToroFiles.sh_. This script is based on _genext2fs_ which is a tool that enables to create an Ext2 image and to populate it. To generate a ToroFiles.img, please see the procedure in the section above.  
 
 ### Networking on KVM ###
 This section explains how to create a private network in which the guest and the host are connected. To do so, it is needed to have installed bridge-utils. Then, execute the following command in `tests` directory:
