@@ -10,4 +10,4 @@ To configure the host, follow the next steps:
 
 `Cloudit.sh TorowithFileSystem onlykvm`
  
-If everything went well, you can get the console of the guest by connecting to host to port 5900. Also, you can connect to port 80 of guest by connecting to port 80 of host.
+If everything went well, you will get the console of the guest by connecting to host to port 5900. Also, you can connect to port 80 of guest by connecting to port 80 of host.
