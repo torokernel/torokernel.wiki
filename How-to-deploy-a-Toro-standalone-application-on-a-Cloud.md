@@ -10,4 +10,10 @@ To configure the host, follow the next steps:
 
 `./CloudIt.sh TorowithFileSystem onlykvm`
  
-If everything went well, you will get the console of the guest by connecting to host to port 5900 of host. In addition, the host will forward the traffic to port 80 to guest. You can try the example TorowithFileSystem by opening the browser to IP of host.     
+If everything went well, you will get the console of the guest by connecting to host to port 5900 of host. In addition, the host will forward the traffic to port 80 to guest. You can try the example TorowithFileSystem by opening the browser to the IP of host.     
+
+NOTE: The toro-bridge used for networking is not persistent after reboot. So if you have already done all the steps, before to run the step number four, you have to create the bridge again by running: 
+
+`virsh net-create toro-kvm-network.xml`
+
+and then using CloudIt again.
