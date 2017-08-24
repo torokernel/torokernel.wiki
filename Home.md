@@ -15,7 +15,7 @@
 
 ## Presentations 
 
-[Comparison between Toro and Linux migration](https://sourceforge.net/projects/toro/files/Documentation/%5BUnnamed%20release%5D/multicore_present.pdf/download)
+[Comparison between Linux and Toro migration mechanism](https://sourceforge.net/projects/toro/files/Documentation/%5BUnnamed%20release%5D/multicore_present.pdf/download)
 
 [Toro in FOSDEM'15](https://sourceforge.net/projects/toro/files/Documentation/%5BUnnamed%20release%5D/toro-fosdem2015.pdf/download)
 
