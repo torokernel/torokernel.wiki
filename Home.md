@@ -21,7 +21,7 @@
 
 [Toro in BUGCON'10](https://downloads.sourceforge.net/project/toro/Documentation/%5BUnnamed%20release%5D/programmingwithtoro.pdf?r=https%3A%2F%2Fsourceforge.net%2Fprojects%2Ftoro%2Ffiles%2FDocumentation%2F%255BUnnamed%2520release%255D%2F&ts=1503588288&use_mirror=ayera)
 
-## Interesting entries in the blog
+## Blog
 
 [Context Switching in Toro](http://torokerneleng.blogspot.co.uk/2010/11/context-switching.html)
 
