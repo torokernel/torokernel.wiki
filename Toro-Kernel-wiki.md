@@ -1,6 +1,3 @@
-# Welcome to the wiki of ToroKernel
-
-
 ## Get started 
 
 [How to Compile and Run an Example in Toro](https://github.com/MatiasVara/torokernel/wiki/How-to-Compile-and-Run-an-Example-in-Toro)
