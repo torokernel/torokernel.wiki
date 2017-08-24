@@ -28,8 +28,7 @@
 [Toro Lock-Free Migration Mechanism](http://torokerneleng.blogspot.co.uk/2010/09/threads-migration-without-lock-in-toro.html)
 
 
-[Toro Memory Protection Mechanims](http://torokerneleng.blogspot.co.uk/2010/12/rings-protection-in-toro.html)
-
+[Toro Memory Protection Mechanisms ](http://torokerneleng.blogspot.co.uk/2010/12/rings-protection-in-toro.html)
 
 
 ## Comments
