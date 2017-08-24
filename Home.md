@@ -15,3 +15,7 @@
 [How to deploy a Toro standalone application on a Cloud](https://github.com/MatiasVara/torokernel/wiki/How-to-deploy-a-Toro-standalone-application-on-a-Cloud)
 
 [How to Debug an Application in Toro](https://github.com/MatiasVara/torokernel/wiki/How-to-Debug-an-Application-in-Toro)
+
+## Comments
+
+Get in touch by emailing to matiasevara@gmail.com
