@@ -1,5 +1,5 @@
 ## Introduction 
-In this section, we present three methods to debug the kernel and the user application. We first present how to add debug symbols during the compilation. Then, we present debug serial console which is main mechanism to get debug information during runtime. We finish this section by showing how to use GDB together with QEMU thus allowing to run the kernel step by step and set breakpoints.    
+In this section, we present three methods to debug the kernel and the user application. We first present how to add debug symbols during the compilation. Then, we present the debug serial console which is the main mechanism to get debug information during runtime. We finish this section by showing how to use GDB together with QEMU to run the kernel step by step and set breakpoints.    
 
 ## Compiling the Kernel with Debug Information 
 In order to track exceptions, the kernel and the application can be compiled with debug symbols. This allows to get a backtrace if an exception happens. To do this, first set the following checkbox in Lazarus: 
