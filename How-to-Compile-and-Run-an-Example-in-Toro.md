@@ -77,18 +77,43 @@ Note that the script `test/CloudIt.sh` must be edited to set up the correct path
 
 `./CloudIt.sh ToroHello`
 
-This will compile ToroHello and then create a guest in KVM with the corresponding image. The script set up the console by using vnc at port 590x of host. If there is only one guest the port will be 5901. To make the VNC to listen in all interfaces, edit `/etc/libvirt/qemu.conf` and uncomment `vnc_listen = "0.0.0.0"`. This will make possible to get the guest console from a remote host by using the ip of the host.  
+This compiles ToroHello and then creates a guest in KVM with the corresponding image. The script set up the console by using vnc at port 590x of host. If there is only one guest the port will be 5901. To make the VNC to listen in all interfaces, edit `/etc/libvirt/qemu.conf` and uncomment `vnc_listen = "0.0.0.0"`. This makes possible to get the guest's console from a remote host by using the ip of the host:  
 
-If compilation success, the script returns serial connection to the guest as is shown in the follow:
+[[images/vncviewer.PNG]]   
+
+If compilation successes, the script returns a serial connection to the guest as is shown in the follow:
 
 `Domain installation still in progress. Waiting for installation to complete.
 Connected to domain ToroHello
 Escape character is ^]
 26/06/2017-21:56:18 CPU0 Thread#0 Initialization of debugging console.`
 
-To escape from the serial console press ^].
-   
-Note: If you face the issue `could not open disk image : Permission denied`, edit `/etc/libvirt/qemu.conf` and uncomment user/group to work as `root`, then restart libvirtd. For more details see https://github.com/jedi4ever/veewee/issues/996
+To escape from the serial console press `^]`.
+
+**Note0:** When CloudIt is used, the script looks for a .kvm file to get the parameters to pass to kvm. These parameters are memory, number of cpus, network card, etc.
+
+**Note1:** If you want to run the guest without recompiling the application just add the **onlykvm** option:
+
+`./CloudIt.sh ToroHello onlykvm`
+
+**Note2:** If you face the issue `could not open disk image : Permission denied`, edit `/etc/libvirt/qemu.conf` and uncomment user/group to work as `root`, then restart libvirtd. For more details see https://github.com/jedi4ever/veewee/issues/996
+
+### Note for Filesystem examples ###
+To easy the creation and population of Ext2 images on Linux the repository provides the script __Populate.ToroFiles.sh_. This script is based on _genext2fs_ which is a tool that enables to create an Ext2 image and to populate it. In Linux, this tool can be installed by using `apt-get` or `yum install`. Once installed, to generate a ToroFiles.img, please see the _Note for Filesystem examples_ in the Windows section.   
 
 ### Networking on KVM ###
-TODO
+This section explains how to create a private network in which the guest and the host are connected. To do so, it is needed to have installed bridge-utils. Then, execute the following command in `tests` directory:
+
+`virsh net-create toro-kvm-network.xml`
+
+This command creates a network named `toronetwork` and a bridge named `toro-bridge`. This command is not persistent so it must be executed after a reboot. Networking can be tested by running the example TorowithFileSystem as we did with ToroHello. If we open `TorowithFileSystem.kvm`, we will see something like this `--network=bridge:toro-bridge,model=e1000` which tells KVM to connect to the bridge by using a **e1000** network card. The guest can be found in 192.100.200.100. This ip is static and can be changed by editing `TorowithFilesystem.pas`. 
+
+#### Port forwarding ####
+To connect guest to outside, we base on nat forwarding which allows to redirect traffic from host's ports to guest's ports. You can find more information in http://wiki.libvirt.org/page/Networking#Forwarding_Incoming_Connections and in https://jamielinux.com/docs/libvirt-networking-handbook/nat-based-network.html. 
+To ease the set up of port forwarding, we provide the file `tests/hook-qemu`. This is an script that will run when the guest **TorowithFileSystem** is started and it forwards the port 80 of host to port 80 of guest. This script can be edited and extended to other guests. To install it, execute this in `tests/` directory.     
+    
+`cp hook-qemu /etc/libvirt/hooks/qemu`
+
+`chmod +x /etc/libvirt/hooks/qemu`
+
+Then, restart the service by doing `service libvirtd restart` and start the guest.

@@ -1,1 +1,38 @@
-Welcome to the torokernel wiki!
+## Get started 
+
+[How to Compile and Run an Example in Toro](https://github.com/MatiasVara/torokernel/wiki/How-to-Compile-and-Run-an-Example-in-Toro)
+
+[How to Compile a Toro's Application with Debug Information](https://github.com/MatiasVara/torokernel/wiki/How-to-Compile-a-Toro's-Application-with-Debug-Information)
+
+[How to deploy a Toro standalone application on a Cloud](https://github.com/MatiasVara/torokernel/wiki/How-to-deploy-a-Toro-standalone-application-on-a-Cloud)
+
+
+## Contribute
+
+[How to Contribute](https://github.com/MatiasVara/torokernel/wiki/How-to-Contribute) 
+
+## Debuging 
+
+[How to Debug an Application in Toro](https://github.com/MatiasVara/torokernel/wiki/How-to-Debug-an-Application-in-Toro)
+
+## Presentations 
+
+[Comparison between Linux and Toro migration mechanism](https://sourceforge.net/projects/toro/files/Documentation/%5BUnnamed%20release%5D/multicore_present.pdf/download)
+
+[Toro in FOSDEM'15](https://sourceforge.net/projects/toro/files/Documentation/%5BUnnamed%20release%5D/toro-fosdem2015.pdf/download)
+
+[Toro in BUGCON'10](https://downloads.sourceforge.net/project/toro/Documentation/%5BUnnamed%20release%5D/programmingwithtoro.pdf?r=https%3A%2F%2Fsourceforge.net%2Fprojects%2Ftoro%2Ffiles%2FDocumentation%2F%255BUnnamed%2520release%255D%2F&ts=1503588288&use_mirror=ayera)
+
+## Blog
+
+[Context Switching in Toro](http://torokerneleng.blogspot.co.uk/2010/11/context-switching.html)
+
+[Toro Free-Lock Migration Mechanism](http://torokerneleng.blogspot.co.uk/2010/09/threads-migration-without-lock-in-toro.html)
+
+
+[Toro Memory Protection Mechanisms ](http://torokerneleng.blogspot.co.uk/2010/12/rings-protection-in-toro.html)
+
+
+## Comments
+
+Get in touch by emailing to matiasevara@gmail.com
