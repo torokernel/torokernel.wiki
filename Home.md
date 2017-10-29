@@ -13,7 +13,7 @@
 
 ## Debuging 
 
-[How to Debug an the Kernel and the Application](https://github.com/MatiasVara/torokernel/wiki/How-to-Debug-an-Application-in-Toro)
+[How to Debug the Kernel and the Application](https://github.com/MatiasVara/torokernel/wiki/How-to-Debug-an-Application-in-Toro)
 
 ## Presentations 
 
