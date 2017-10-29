@@ -4,7 +4,7 @@
 
 [How to Compile a Toro's Application with Debug Information](https://github.com/MatiasVara/torokernel/wiki/How-to-Compile-a-Toro's-Application-with-Debug-Information)
 
-[How to deploy a Toro standalone application on a Cloud](https://github.com/MatiasVara/torokernel/wiki/How-to-deploy-a-Toro-standalone-application-on-a-Cloud)
+[How to Deploy a Toro standalone application on a Cloud](https://github.com/MatiasVara/torokernel/wiki/How-to-deploy-a-Toro-standalone-application-on-a-Cloud)
 
 
 ## Contribute
@@ -13,7 +13,7 @@
 
 ## Debuging 
 
-[How to Debug the Kernel and the Application](https://github.com/MatiasVara/torokernel/wiki/How-to-Debug-the-Kernel-and-the-Application-in-Toro)
+[How to Debug the Kernel and the Application in Toro](https://github.com/MatiasVara/torokernel/wiki/How-to-Debug-the-Kernel-and-the-Application-in-Toro)
 
 ## Presentations 
 
