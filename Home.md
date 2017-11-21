@@ -6,7 +6,7 @@
 
 [How to Deploy a Toro standalone application on a Cloud](https://github.com/MatiasVara/torokernel/wiki/How-to-deploy-a-Toro-standalone-application-on-a-Cloud)
 
-[Supported Hypervisors](https://github.com/MatiasVara/torokernel/wiki/Supported-Hypervisors)
+[List of Supported Hypervisors](https://github.com/MatiasVara/torokernel/wiki/Supported-Hypervisors)
 
 ## Contribute
 
