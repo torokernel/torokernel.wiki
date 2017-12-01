@@ -3,6 +3,7 @@
 - KVM
 - Hyper-V
 - VMWare
+- Virtual Box
 
 ## List of unsupported Hypervisors
-- Virtual Box
+
