@@ -1,5 +1,5 @@
 # Introduction #
-The objective of this HOWTO is to manage to compile and run the tests examples that come with torokernel. These tests examples are a good starting point with torokernel. They are simple examples that shows some particular functionality of Toro. To start, first clone the code of torokernel by doing: 
+The objective of this HOWTO is to compile and run the examples that come with torokernel. These examples are a good starting point with torokernel. They are simple examples that shows some particular functionality of Toro. To start, first clone the code of torokernel by doing: 
 
 `git clone git@github.com:MatiasVara/torokernel.git`
 
