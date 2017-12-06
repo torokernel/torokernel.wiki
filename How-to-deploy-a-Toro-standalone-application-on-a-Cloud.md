@@ -4,8 +4,8 @@ This wiki presents the minimal installation on a Ubuntu Xenia to run a Toro stan
 ## Configuring a Ubuntu Xenia to run a Toro example ##   
 To configure the host, follow the next steps:
 1. Clone the Toro repo which contains the needed scripts to setup the host.
-2. Run _torokernel/tests/SetupCloudGuest.sh_. This installs KVM and other needed tools.
-3. Download the image to run the guest and put it in _torokernel/tests/_. You may download _TorowithFileSystem.img_ from [here](https://sourceforge.net/projects/toro/files/ToroKernelImages/TorowithFileSystem.img/download).
+2. Run _torokernel/examples/SetupCloudGuest.sh_. This installs KVM and other needed tools.
+3. Download the image to run the guest and put it in _torokernel/examples/_. You may download _TorowithFileSystem.img_ from [here](https://sourceforge.net/projects/toro/files/ToroKernelImages/TorowithFileSystem.img/download).
 4. Finally, run:
 
 `./CloudIt.sh TorowithFileSystem onlykvm`
