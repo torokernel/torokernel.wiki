@@ -3,7 +3,7 @@ The objective of this HOWTO is to manage to compile and run the tests examples t
 
 `git clone git@github.com:MatiasVara/torokernel.git`
 
-The code of the tests can be found in `torokernel/tests`
+The code of the tests can be found in `torokernel/examples`
 
 ## Window Users ##
 On Windows, tests can be compiled either by using **Lazarus IDE** or by the **command-line**. The former option is straight and only needs Lazarus. The later needs more work. We explain both ways in the following. We base on Windows 10 for x86-64.  
@@ -38,7 +38,7 @@ The project _TorowithFileSystem.pas_ illustrates the use of the **Toro Virtual F
 
 To easy the creation and population of Ext2 images on Windows 10, the repository provides the script __Populate.ToroFiles.cmd_. This script is based on _genext2fs_ which is a tool that enables to create an Ext2 image and to populate it.
 
-To illustrate the use of _Populate.ToroFiles.cmd_, we first create a directory named _ToroFiles_ in `torokernel/tests/` which contains the following files:
+To illustrate the use of _Populate.ToroFiles.cmd_, we first create a directory named _ToroFiles_ in `torokernel/examples/` which contains the following files:
 
 `./web`
 
@@ -69,11 +69,11 @@ This installs Lazarus in `c:\lazarus`. Once installed, we install KVM and the br
 
 `sudo apt-get install qemu-kvm libvirt-bin ubuntu-vm-builder bridge-utils`
 
-Finally, we have to clone toro repository and use the script `tests/CloudIt.sh` to run the examples. This work is still experimental so we clone from the work-in-progress branch.  
+Finally, we have to clone toro repository and use the script `examples/CloudIt.sh` to run the examples. This work is still experimental so we clone from the work-in-progress branch.  
 
 `git clone  -b toroonkvm git@github.com:MatiasVara/torokernel.git`
 
-Note that the script `test/CloudIt.sh` must be edited to set up the correct path to lazarus.exe. Then, we have to invoke the script with the correct parameters. For example, to compile and run ToroHello we do:
+Note that the script `examples/CloudIt.sh` must be edited to set up the correct path to lazarus.exe. Then, we have to invoke the script with the correct parameters. For example, to compile and run ToroHello we do:
 
 `./CloudIt.sh ToroHello`
 
@@ -110,7 +110,7 @@ This command creates a network named `toronetwork` and a bridge named `toro-brid
 
 #### Port forwarding ####
 To connect guest to outside, we base on nat forwarding which allows to redirect traffic from host's ports to guest's ports. You can find more information in http://wiki.libvirt.org/page/Networking#Forwarding_Incoming_Connections and in https://jamielinux.com/docs/libvirt-networking-handbook/nat-based-network.html. 
-To ease the set up of port forwarding, we provide the file `tests/hook-qemu`. This is an script that will run when the guest **TorowithFileSystem** is started and it forwards the port 80 of host to port 80 of guest. This script can be edited and extended to other guests. To install it, execute this in `tests/` directory.     
+To ease the set up of port forwarding, we provide the file `examples/hook-qemu`. This is an script that will run when the guest **TorowithFileSystem** is started and it forwards the port 80 of host to port 80 of guest. This script can be edited and extended to other guests. To install it, execute this in `examples/` directory.     
     
 `cp hook-qemu /etc/libvirt/hooks/qemu`
 
