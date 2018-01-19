@@ -12,6 +12,8 @@
 
 [How to Contribute](https://github.com/MatiasVara/torokernel/wiki/How-to-Contribute) 
 
+[Agile Board](https://github.com/MatiasVara/torokernel/wiki/Agile-board) 
+
 ## Debuging 
 
 [How to Debug the Kernel and the Application in Toro](https://github.com/MatiasVara/torokernel/wiki/How-to-Debug-the-Kernel-and-the-Application-in-Toro)
