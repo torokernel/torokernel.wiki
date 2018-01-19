@@ -1,1 +1,1 @@
-TODO
+To get access to the Toro project agile board, please install Zenhub. 
