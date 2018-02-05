@@ -28,6 +28,7 @@
 
 [A Toro in the Cloud](https://sourceforge.net/projects/toro/files/Documentation/%5BUnnamed%20release%5D/UnToroenlaNube.pdf/download)
 
+[Toro in FOSDEM'18](https://fosdem.org/2018/schedule/event/microkernel_toro_reducing_cpu_usage/attachments/slides/2294/export/events/attachments/microkernel_toro_reducing_cpu_usage/slides/2294/ToroFosdem2018.pdf?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3Bct5Cx6rZRNK5TFcxfD5HrQ%3D%3D)
 
 ## Blog
 
