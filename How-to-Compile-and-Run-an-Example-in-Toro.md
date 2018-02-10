@@ -47,7 +47,7 @@ To illustrate the use of _Populate.ToroFiles.cmd_, we first create a directory n
 Then, we invoke the script _Populate.ToroFiles.cmd_ to create an ext2 image and populate it with the _ToroFiles_ directory. This script generates a 8MB image named _ToroFiles.img_ that contains the files in the directory _ToroFiles_. To check if the files are correctly set up, we can compile and run the project _TorowithFileSystem.pas_ and access to 192.100.200.100 from a web browser. If everything went well, it should show the content of index.html previously generated. 
 
 ## Linux Users ##
-This procedure explains how to compile Toro examples on Ubuntu Xenia (64 bits). To ease this task, we first propose to use a docker image that includes all the tools needed to compile Toro. In the second procedure, we present how to install all the tools needed to compile and run Toro.  
+This procedure explains how to compile Toro examples on Ubuntu Xenia (64 bits). To ease this task, we first propose to use a docker image that includes all the tools needed to compile Toro. In the second procedure, we present how to install from scratch all the tools needed to compile and run Toro.  
 
 #### Using toro-for-ubuntu docker image####
 To compile Toro using a docker image, you need first to install docker (see [here](https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-docker-ce-1)). Once installed, you need to clone torokernel repo and then pull the docker image that contains all the tools:
