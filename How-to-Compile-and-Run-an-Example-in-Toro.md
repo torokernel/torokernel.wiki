@@ -49,7 +49,7 @@ Then, we invoke the script _Populate.ToroFiles.cmd_ to create an ext2 image and 
 ## Linux Users ##
 This procedure explains how to compile Toro examples on Ubuntu Xenia (64 bits). To ease this task, we first propose to use a docker image that includes all the tools needed to compile Toro. In the second procedure, we present how to install from scratch all the tools needed to compile and run Toro.  
 
-#### Using toro-for-ubuntu docker image####
+#### Using toro-for-ubuntu docker image ####
 To compile Toro using a docker image, you need first to install docker (see [here](https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-docker-ce-1)). Once installed, you need to clone torokernel repo and then pull the docker image that contains all the tools:
 
 `docker pull torokernel/ubuntu-for-toro`
