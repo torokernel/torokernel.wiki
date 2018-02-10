@@ -56,7 +56,7 @@ To compile Toro using a docker image, you need first to install docker (see [her
 
 Second, use **ClouidIt.sh** to compile and run any example. For example, by running this command in `./torokernel/examples/` you will compile and run ToroHello example:
 
-`./CloudIt.sh ToroHello. `
+`./CloudIt.sh ToroHello`
 
 **Note**: You need first to install KVM to be able to run the example.  
 
