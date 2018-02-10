@@ -60,7 +60,7 @@ Second, use **ClouidIt.sh** to compile and run any example. For example, by runn
 
 **Note**: You need first to install KVM to be able to run the example.  
 
-#### Without using toro-for-ubuntu docker image####
+#### Without using toro-for-ubuntu docker image ####
 This procedure explains how to compile Toro examples in Ubuntu Xenia (64 bits). To compile the examples, we base on **Wine** and **Lazarus**. You can find the link to download Lazarus in the section above. To install Wine, run the following commands in a console:    
 
 `sudo dpkg --add-architecture i386`
