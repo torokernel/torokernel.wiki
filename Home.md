@@ -8,6 +8,8 @@
 
 [List of Supported Hypervisors](https://github.com/MatiasVara/torokernel/wiki/Supported-Hypervisors)
 
+[How to run Toro on Qemu-Lite](https://github.com/MatiasVara/torokernel/wiki/How-to-Run-Toro-on-QemuLite)
+
 ## Contribute
 
 [How to Contribute](https://github.com/MatiasVara/torokernel/wiki/How-to-Contribute) 
