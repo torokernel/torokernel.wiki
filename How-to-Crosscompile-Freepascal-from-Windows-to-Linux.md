@@ -12,7 +12,7 @@ If compilation has been successful, you'll get the following message:
 
 [[images/fpcupdeluxe2.PNG]]
 
-Second, you need to install the cross compiler of FPC for Linux64. You select x86-64 as CPU and Linux as OS. You need to click on FPC Only again to lunch the compilation:
+Second, you need to install the cross compiler of FPC for Linux64. You select x86-64 as CPU and Linux as OS. You need to click on **Crosscompiler**  to launch the compilation:
 
 [[images/fpcupdeluxe3-crossfpc.PNG]]
 
@@ -28,4 +28,4 @@ The last step is to install only Lazarus. You need to select x86-64 as CPU and W
 
 [[images/fpcupdeluxe6-lazarus.PNG]]
 
-If compilation has been successful, you'll find a new Lazarus icon on the Desktop. You must use that icon to lunch the Lazarus for this installation. If you want to make Lazarus uses the crosscompiler you just have to select Linux in the project settings. 
+If compilation has been successful, you'll find a new Lazarus icon on the Desktop. You must use that icon to start the Lazarus that uses this installation. If you want to make Lazarus to crosscompile to Linux you just have to select Linux in the project settings. 
