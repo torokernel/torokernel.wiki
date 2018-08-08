@@ -1,6 +1,6 @@
 # Introduction
 
-In this document, we present how to get a Freepascal crosscompiler from Windows to Linux. We also explain how to install Lazarus and makes use the new installation. By doing so, you'll get a Lazarus installation that allows you to compiler both for Windows and Linux.  
+In this document, we present how to get a Freepascal crosscompiler from Windows to Linux by using Fpcupdeluxe. We explain how to install Lazarus and makes it use the new installation. When you finish this document, you'll get a Lazarus installation that allows you to compile both for Windows and Linux.  
 
 # Steps
 
