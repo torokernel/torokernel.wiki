@@ -2,6 +2,8 @@
 
 [How to Compile and Run an Example in Toro](https://github.com/MatiasVara/torokernel/wiki/How-to-Compile-and-Run-an-Example-in-Toro)
 
+[How to Cross Compile FPC from Windows to Linux](https://github.com/MatiasVara/torokernel/wiki/How-to-Crosscompile-Freepascal-from-Windows-to-Linux)
+
 [How to Compile a Toro's Application with Debug Information](https://github.com/MatiasVara/torokernel/wiki/How-to-Compile-a-Toro's-Application-with-Debug-Information)
 
 [How to Deploy a Toro standalone application on a Cloud](https://github.com/MatiasVara/torokernel/wiki/How-to-deploy-a-Toro-standalone-application-on-a-Cloud)
