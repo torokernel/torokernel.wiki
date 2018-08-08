@@ -12,7 +12,7 @@ If compilation has been successful, you'll get the following message:
 
 [[images/fpcupdeluxe2.PNG]]
 
-Second, you need to install the cross compiler of FPC for Linux64. You select x86-64 as CPU and Linux as OS. You need to click on **Crosscompiler**  to launch the compilation:
+Second, you need to install the cross compiler of FPC for Linux64. You select x86-64 as CPU and Linux as OS. You need to click on **Install Crosscompiler** to start the compilation:
 
 [[images/fpcupdeluxe3-crossfpc.PNG]]
 
