@@ -1,8 +1,6 @@
 ## First steps with Toro 
 [My first three applications in Toro](https://github.com/MatiasVara/torokernel/wiki/My-first-three-applications-in-Toro)
 
-[How to Cross Compile FPC from Windows to Linux](https://github.com/MatiasVara/torokernel/wiki/How-to-Crosscompile-Freepascal-from-Windows-to-Linux)
-
 ## Going forward
 [How to Compile a Toro's Application with Debug Information](https://github.com/MatiasVara/torokernel/wiki/How-to-Compile-a-Toro's-Application-with-Debug-Information)
 
