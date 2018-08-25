@@ -1,9 +1,9 @@
-## Get started 
-
-[How to Compile and Run an Example in Toro](https://github.com/MatiasVara/torokernel/wiki/How-to-Compile-and-Run-an-Example-in-Toro)
+## First steps with Toro 
+[Start with Toro](https://github.com/MatiasVara/torokernel/wiki/How-to-Crosscompile-Freepascal-from-Windows-to-Linux)
 
 [How to Cross Compile FPC from Windows to Linux](https://github.com/MatiasVara/torokernel/wiki/How-to-Crosscompile-Freepascal-from-Windows-to-Linux)
 
+## Going forward
 [How to Compile a Toro's Application with Debug Information](https://github.com/MatiasVara/torokernel/wiki/How-to-Compile-a-Toro's-Application-with-Debug-Information)
 
 [How to Deploy a Toro standalone application on a Cloud](https://github.com/MatiasVara/torokernel/wiki/How-to-deploy-a-Toro-standalone-application-on-a-Cloud)
@@ -11,12 +11,6 @@
 [List of Supported Hypervisors](https://github.com/MatiasVara/torokernel/wiki/Supported-Hypervisors)
 
 [How to run Toro on Qemu-Lite](https://github.com/MatiasVara/torokernel/wiki/How-to-Run-Toro-on-QemuLite)
-
-## Contribute
-
-[How to Contribute](https://github.com/MatiasVara/torokernel/wiki/How-to-Contribute) 
-
-[Agile Board](https://github.com/MatiasVara/torokernel/wiki/Agile-board) 
 
 ## Debuging 
 
@@ -43,6 +37,11 @@
 
 [Toro Memory Protection Mechanisms ](http://torokerneleng.blogspot.co.uk/2010/12/rings-protection-in-toro.html)
 
+## Contribute
+
+[How to Contribute](https://github.com/MatiasVara/torokernel/wiki/How-to-Contribute) 
+
+[Agile Board](https://github.com/MatiasVara/torokernel/wiki/Agile-board) 
 
 ## Comments
 
