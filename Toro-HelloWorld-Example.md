@@ -77,7 +77,7 @@ Once everything is installed, go to Lazarus and open the project `ToroHelloWorld
 
 To check that Toro is alive you can open your web-browser and go to http://192.100.200.100:8080. You will get something like:
 
-[[images/qemuwebmicro.png]]   
+[[images/qemuwebmicro.PNG]]   
 
 ## Linux Users ##
 In Linux, you just need to execute the following command in `torokernel/examples`: 
@@ -107,7 +107,7 @@ Third, comment line 145 and uncomment 146, it should look like:
 
 By doing this, we tell QEMU to mount the directory `torokernel/examples/ToroFiles` to the  Guest. This way Toro can access the files as a FAT partition. Finally, compile and run the example. If you try to browse to the guest you will get the content of the file index.html which is located in `torokernel/examples/ToroFiles/web`. If everything went well you will get the following output in QEMU. 
 
-[[images/qemutorowithfs.png]]   
+[[images/qemutorowithfs.PNG]]   
 
 ### Ext2 image in Windows ###
 If you want to use an Ext2 Filesystem in Windows, you need to modify the example accordingly. For example, you have to revert the the changes we did in the previous section. To easy the creation and population of Ext2 images,, the repository provides the script __Populate.ToroFiles.cmd_. This script is based on _genext2fs_ which is a tool that enables to create an Ext2 image and to populate it. To illustrate the use of _Populate.ToroFiles.cmd_, we first create a directory named _ToroFiles_ in `torokernel/examples/` which contains the following files:
