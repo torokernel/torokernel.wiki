@@ -1,5 +1,5 @@
 ## First steps with Toro 
-[Start with Toro](https://github.com/MatiasVara/torokernel/wiki/How-to-Crosscompile-Freepascal-from-Windows-to-Linux)
+[My first three applications in Toro](https://github.com/MatiasVara/torokernel/wiki/My-first-three-applications-in-Toro)
 
 [How to Cross Compile FPC from Windows to Linux](https://github.com/MatiasVara/torokernel/wiki/How-to-Crosscompile-Freepascal-from-Windows-to-Linux)
 
