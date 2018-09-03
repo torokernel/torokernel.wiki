@@ -4,7 +4,7 @@ We present how to crosscompile Freepascal from Windows to Linux by using **Fpcup
 
 # Steps
 
-First, download **fpcupdeluxe** from [here](https://github.com/newpascal/fpcupdeluxe/releases/download/v1.6.1g/fpcupdeluxe-x86_64-win64.exe). Once executed it, you need first to install FPC by selecting x86-64 as CPU and Windows as OS. You can select the location of the installation by clicking on **Set InstallDir** at the top left of the window. In this example, we are installing all the binaries in **c:\fpcupdeluxe2** directory. To start the installation, just click on **FPC only**. 
+First, download **fpcupdeluxe** from [here](https://github.com/newpascal/fpcupdeluxe/releases/download/v1.6.1g/fpcupdeluxe-x86_64-win64.exe). Once executed it, you need first to install FPC by selecting x86-64 as CPU and Windows as OS. You can select the location of the installation by clicking on **Set InstallDir** at the top left of the window. In this example, we are installing all the binaries in **c:\fpcupdeluxe2** directory. Note we select in stable in FPC and Lazarus version. To start the installation, just click on **FPC only**. 
 
 [[images/fpcupdeluxe1.PNG]]
 
