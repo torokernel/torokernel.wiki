@@ -24,7 +24,7 @@ If compilation has been successful you'll get a message as in the following figu
 
 [[images/fpcupdeluxe5-crossfpc.PNG]]
 
-The last step is to install only Lazarus. You need to select x86-64 as CPU and Windows as OS. Finally you trigger the compilation by clicking on **Only Lazarus** .
+The last step is to install only Lazarus. You need to select x86-64 as CPU and Windows as OS. Finally trigger the compilation by clicking on **Only Lazarus** .
 
 [[images/fpcupdeluxe6-lazarus.PNG]]
 
