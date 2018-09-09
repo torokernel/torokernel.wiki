@@ -89,7 +89,7 @@ After doing this, go to directory `torokernel/examples/`and call CloudIt with th
 
 You can check that everything is working by accessing to http://192.100.200.100:8080/. 
 
-# Hello World WebServer Example #
+# Simple WebServer Example #
 In this example, we are going to learn how to use a Filesystem in Toro. The example is a web server that reads a file named `index.html` and sends it each time a client request it. The file `index.html` is located in `torokernel/examples/ToroFiles`.
 
 ## Windows Users ##
