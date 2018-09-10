@@ -95,7 +95,7 @@ In this example, we are going to learn how to use a Filesystem in Toro. The exam
 
 ## Windows Users ##
 In Windows, the easier filesystem to use is FAT. It also possible to use Ext2 but we leave it for later. For the moment, Toro can only read from FAT. We are going to slightly modify the example to make it use FAT. 
-First, you need to open the project `TorowithFileSystem.lpi` which is located in `torokernel/examples`. Go to line 42 and replace `-drive format=raw,file=ToroFiles.img` by `-drive file=fat:rw:ToroFiles`. This tells QEMU to mount the directory `torokernel/examples/ToroFiles` as a FAT filesyste. 
+First, you need to open the project `TorowithFileSystem.lpi` which is located in `torokernel/examples`. Go to line 42 and replace `-drive format=raw,file=ToroFiles.img` by `-drive file=fat:rw:ToroFiles`. This tells QEMU to mount the directory `torokernel/examples/ToroFiles` as a FAT file system. 
 Second,  comment line 55 and uncomment line 56. It should look like:
 
 `//  Ext2 in '..\rtl\drivers\Ext2.pas',`
