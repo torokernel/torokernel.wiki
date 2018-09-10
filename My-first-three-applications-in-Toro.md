@@ -81,8 +81,14 @@ To check that Toro is alive you can open your web-browser and go to http://192.1
 
 ## Linux Users ##
 In Linux, you just need to execute the following command in `torokernel/examples`: 
+
 `virsh net-create toro-kvm-network.xml`
-This command creates a network named `toronetwork` and a bridge named `toro-bridge`. This command is not persistent so it must be executed after a reboot.
+
+This command creates a network named `toronetwork` and a bridge named `toro-bridge`. This command is not persistent so it must be executed after each reboot. To do it persistant, you should run:
+
+`virsh net-define toro-kvm-network.xml`
+
+
 After doing this, go to directory `torokernel/examples/`and call CloudIt with the following parameters::
 
 `./CloudIt.sh ToroHelloWorldMicroservice`
