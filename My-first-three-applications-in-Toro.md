@@ -46,6 +46,7 @@ If compilation has been successful, a binary named **build** has been generated.
 Now we can just go to  `torokernel/builder/` and run:
 
 `chmod +x CloudIt.sh`
+
 `./CloudIt.sh ToroHello`
 
 This compiles ToroHello and then creates a guest in KVM with the corresponding image. The script set up the console by using vnc at port 590x of host. If there is only one guest the port will be 5900. If compilation successes, the script returns a serial connection to the guest as is shown in the follow:
