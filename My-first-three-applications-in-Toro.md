@@ -90,6 +90,19 @@ This command creates a network named `toronetwork` and a bridge named `toro-brid
 `./CloudIt.sh ToroHelloWorldMicroservice`
 
 You can check that everything is working by accessing to http://192.100.200.100:8080/. 
+You can also use qemu and create the bridge manually. To do this, first create a bridge named br0 by doing: 
+
+`sudo brctl addbr br0`
+
+Then, edit /etc/qemu-ifup and modify the line switch `switch=br0`. To finish, create the tap device and enable it by doing:    
+
+`sudo tunctl -b`
+
+`sudo sh /etc/qemu-ifup tap0`
+
+You can now call qemu by doing:
+
+`qemu-system-x86_64 -m 256 -smp 1 -drive format=raw,file=ToroHelloWorldMicroservice.img -net nic,model=virtio -net tap,ifname=tap0`
 
 # Simple WebServer Example #
 In this example, we are going to learn how to use a Filesystem in Toro. The example is a web server that reads a file named `index.html` and sends it each time a client request it. The file `index.html` is located in `torokernel/examples/ToroFiles`.
