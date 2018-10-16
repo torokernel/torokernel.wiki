@@ -98,6 +98,10 @@ Then, edit /etc/qemu-ifup and modify the line switch `switch=br0`. To finish, cr
 
 `sudo tunctl -b`
 
+`brctl addif br0 tap0`
+
+`ifconfig br0 192.100.200.1 netmask 255.255.255.0 up` 
+
 `sudo sh /etc/qemu-ifup tap0`
 
 You can now call qemu by doing:
