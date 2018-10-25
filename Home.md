@@ -26,6 +26,8 @@
 
 [Toro in FOSDEM'18](https://fosdem.org/2018/schedule/event/microkernel_toro_reducing_cpu_usage/attachments/slides/2294/export/events/attachments/microkernel_toro_reducing_cpu_usage/slides/2294/ToroFosdem2018.pdf?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3Bct5Cx6rZRNK5TFcxfD5HrQ%3D%3D)
 
+[Toro in OSSummitEU'18](https://events.linuxfoundation.org/wp-content/uploads/2017/12/Toro-Kernel-A-Dedicated-Kernel-for-Microservices-Matias-Vara-Larsen-Silicon-Gears-Cesar-Bernardini-Barracuda.pdf)
+
 ## Blog
 
 [Context Switching in Toro](http://torokerneleng.blogspot.co.uk/2010/11/context-switching.html)
