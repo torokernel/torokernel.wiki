@@ -30,7 +30,7 @@ In this case, I created a bucket named **torobucket** and I uploaded the **.tar.
 
 `gcloud compute instances create toroexcept1 --zone us-central1-a --image toroexcept --metadata serial-port-enable=1`
 
-I created an instance named **toroexcept1** by using using the image named **toroexcept**. 
+I created an instance named **toroexcept1** by using the image named **toroexcept**. 
 
 ## 6. Connect to the Instance by using the serial port:
 
