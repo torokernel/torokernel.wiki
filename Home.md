@@ -12,6 +12,8 @@
 
 [How to run Toro on Qemu-Lite](https://github.com/MatiasVara/torokernel/wiki/How-to-Run-Toro-on-QemuLite)
 
+[How-to-run-an-Instance-of-Toro-in-Google-Compute-Engine](https://github.com/torokernel/torokernel/wiki/How-to-run-an-Instance-of-Toro-in-Google-Compute-Engine)
+
 ## Debuging 
 
 [How to Debug the Kernel and the Application in Toro](https://github.com/MatiasVara/torokernel/wiki/How-to-Debug-the-Kernel-and-the-Application-in-Toro)
