@@ -15,11 +15,13 @@ Download a prebuilt image from the release section.
 ### 3. Rename and compress the image:
 
 `mv ExceptionHandling.img disk.raw`
+
 `tar -Sczf exceptions.tar.gz disk.raw`
 
 ## 4. Upload disk tarball to Google Cloud Storage
 
 `gsutil mb gs://torobucket`
+
 `gsutil cp exceptions.tar.gz gs://torobucket/exceptions.tar.gz`
 
 In this case, I created a bucket named **torobucket** and I uploaded the **.tar.gz** there. 
@@ -39,4 +41,4 @@ If Toro has correctly booted you will get something like this:
 `[10/04/2019-14:56:52] CPU0 Thread#3221200800 [0x400249] in ??:??`
 
 # Conclusions
-In this wiki, we have shown how to deploy an instance of Toro in the GCE. We have used a simple example that prints something through the serial port. The use of the networking remains as a future work.  
+In this wiki, we have shown how to deploy an instance of Toro in the GCE. We have used a simple example that prints something through the serial port. The use of networking remains as future work.  
