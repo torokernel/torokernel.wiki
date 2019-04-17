@@ -7,9 +7,9 @@ Before going through the steps, you need to install **AWS CLI** and to have a Bu
 ## Step 1
 Create a file named **containers.json** and add the following content:
 
-`  {`
-
-    `"Description": "Hello World in Toro",`
+`{`
+    
+`"Description": "Hello World in Toro",`
 
     `"Format": "raw",`
 
@@ -18,10 +18,7 @@ Create a file named **containers.json** and add the following content:
         `"S3Bucket": "toroimages",`
 
         `"S3Key": "HelloWorld.img"`
-
-
     `}`
-
 `}`
 
 Then create a snapshot by doing:
