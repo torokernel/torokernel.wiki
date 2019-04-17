@@ -14,6 +14,8 @@
 
 [How to run an Instance of Toro in Google Compute Engine](https://github.com/torokernel/torokernel/wiki/How-to-run-an-Instance-of-Toro-in-Google-Compute-Engine)
 
+[How to run an Instance of Toro in Amazon Web Service](https://github.com/torokernel/torokernel/wiki/How-to-run-an-Instance-of-Toro-in-Amazon-Web-Service)
+
 ## Debugging 
 
 [How to Debug the Kernel and the Application in Toro](https://github.com/MatiasVara/torokernel/wiki/How-to-Debug-the-Kernel-and-the-Application-in-Toro)
