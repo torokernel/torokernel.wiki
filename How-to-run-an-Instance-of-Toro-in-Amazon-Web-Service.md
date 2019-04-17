@@ -32,13 +32,13 @@ You have to wait until the importing is **completed**. To check this, execute:
 
 `aws ec2 describe-import-snapshot-tasks --import-task-ids import-snap-03e2e560726a41171`
 
-# Step 2
+## Step 2
 We are going to create an image from the snapshot. To do this, go first to Snapshot and then tp Actions> Create Image.
 
 [[images/fromaimgetosnap.png]]
 
-# Step 3
-We are going to use the created image to create an instance. To do this, go to **Create Instance** and select the correcpoding AMI.  
+## Step 3
+We are going to use the created image to create an instance. To do this, go to **Create Instance** and select the corresponding AMI.  
 
 [[images/createinst.png]]
 
