@@ -5,24 +5,22 @@ This wiki presents how to launch an instance of Toro in the Google Compute Engin
 
 In the next steps, we show how to get the example working. 
 
-# Steps
-
-### 1. Get access to the Google Cloud Shell
+## Step 1. Get access to the Google Cloud Shell
 
 To get the shell, go to http://console.cloud.google.com and then click on **Enable Cloud Shell** at top right. In this case, we have previously created a project named torotest1. 
 
-### 2. Get a prebuilt image:
+## Step 2. Get a prebuilt image
 Download a prebuilt image from the release section. 
 
 `wget https://github.com/torokernel/torokernel/releases/download/master-471/ExceptionHandling.img`
 
-### 3. Rename and compress the image:
+## Step 3. Rename and compress the image
 
 `mv ExceptionHandling.img disk.raw`
 
 `tar -Sczf exceptions.tar.gz disk.raw`
 
-## 4. Upload disk tarball to Google Cloud Storage
+## Step 4. Upload disk tarball to Google Cloud Storage
 
 `gsutil mb gs://torobucket`
 
@@ -32,13 +30,13 @@ Download a prebuilt image from the release section.
 
 In this case, I created a bucket named **torobucket** and I uploaded the **.tar.gz** there. I also created the image named **toroexcept**. 
 
-## 5. Create an instance
+## Step 5. Create an instance
 
 `gcloud compute instances create toroexcept1 --zone us-central1-a --image toroexcept --metadata serial-port-enable=1`
 
 I created an instance named **toroexcept1** by using the image named **toroexcept**. 
 
-## 6. Connect to the Instance by using the serial port:
+## Step 6. Connect to the Instance by using the serial port
 
 `gcloud compute connect-to-serial-port toroexcept1 --zone=us-central1-a`
 
