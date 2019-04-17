@@ -1,5 +1,5 @@
 # Introduction
-This wiki presents how to launch an instance of Toro in the Google Compute Engine by using the Google Cloud Shell. We use as a running example **Exceptions.pas**. We demostrate that Toro correctly boots by checking the serial port. You can watch the whole procedure here:
+This wiki presents how to launch an instance of Toro in the Google Compute Engine by using the Google Cloud Shell. We use as a running example **Exceptions.pas**. We demonstrate that Toro correctly boots by checking the serial port. You can watch the whole procedure here:
 
 [[images/toroingcfast.gif]]
 
