@@ -1,7 +1,7 @@
 # Introduction
 This wiki presents how to launch an instance of Toro in Amazon Web Service (AWS). We use as a running example **HelloWorld.pas**. We demonstrate that Toro correctly boots by checking the screen. 
 
-[[images/toroinawsfast.gif]]
+[[images/toroinawsfast.webm]]
 
 # Requirements
 Before going through the steps, you need to install **AWS CLI** and to have a Bucket named **toroimages**. Then, you have to upload a pre-built image of Toro. For example, you can upload **HelloWorld.img** example from [here](https://github.com/torokernel/torokernel/releases/download/master-471/HelloWorld.img).
