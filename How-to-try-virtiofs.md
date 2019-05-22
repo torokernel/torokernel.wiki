@@ -5,7 +5,9 @@ This HOWTO explains how to try VirtioFS (https://virtio-fs.gitlab.io/) to share 
 Roughly speaking, VirtIOFS is a virtio device that allows to share a directory from the host between multiples VMs. The hypervisor is the server and the guest is the client. To communicate, they base on FUSE. If you want to know more about VirtioFS, please check the bibliography section. 
      
 ## Compile QEMU with VirtIOFS
-First, you need to build virtiofs QEMU by following the tutorial at [here](https://virtio-fs.gitlab.io/howto-qemu.html). You can start with the **Building QEMU** section and then follow the **Running with virtio-fs** section.
+First, you need to build virtiofs QEMU by following the tutorial at [here](https://virtio-fs.gitlab.io/howto-qemu.html). You can start with the **Building QEMU** section and then follow the **Running with virtio-fs** section. It may be necessary to install the following dependencies before compilation:
+
+`apt-get install pkg-config glib-2.40 gthread-2.0 libglib2.0-dev libpixman-1-dev libseccomp-dev`
 
 ## Compile StaticWebServer example
 The StaticWebServer example can be compiled with support for virtiofs. First, you need to edit the script **RunwithVirtioFS.sh** and set up the path to virtiofs QEMU:
