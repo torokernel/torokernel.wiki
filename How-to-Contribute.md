@@ -30,5 +30,5 @@
 * Your patch, once merged, will be maintained as prime source by the core developers of TORO kernel.
 
 ## Toro Code Syntax Style ##
-Submission must follow the official Borland Object Pascal and Delphi syntax otherwise the submission will be rejected. More information about the code syntax style can be found in https://edn.embarcadero.com/article/10280 and http://kodu.ut.ee/~jellen/delphi/cs.html
+Submission must follow the official Borland Object Pascal and Delphi syntax otherwise the submission will be rejected. More information about the code syntax style can be found in https://edn.embarcadero.com/article/10280.
 
