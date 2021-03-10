@@ -16,6 +16,8 @@ To see the backtrace working, you can compile the example ToroException.pas. If 
 
 Together with the exception crash we get the backtrace pointing the line that made the exception. 
 
+TODO: backtrace does not work anymore! Only the adds can be displayed but not the symbols.
+
 ## Enable Debug Serial Console
 Toro relies on the serial console to output debug information. The file **Toro.inc** contains the symbols that can be enabled to produce debug information. Before to enable any of this symbols, we have to enable the symbol `{$DEFINE DEBUG}` 
 which initializes serial console. After doing this, we have to configure QEMU to redirect the serial console to a file. To do this, we add the following to the line that invokes QEMU:
@@ -24,13 +26,58 @@ which initializes serial console. After doing this, we have to configure QEMU to
 
 By doing this, we get in the file torodebug.txt the output from the serial console. For example, a typical output may be:
 
-``22/10/2017-10:37:33 CPU0 Thread#0 Initialization of debugging console.``
+```bash
+22/10/2017-10:37:33 CPU0 Thread#0 Initialization of debugging console
+22/10/2017-10:37:33 CPU0 Thread#0 Crash dumping is Enabled
+18/08/2017-09:27:54 CPU0 Thread#272039544 DedicateNetwork: dedicating on CPU0
+18/08/2017-09:27:54 CPU0 Thread#272039544 DedicateNetwork: New Driver dedicated to CPU#0
+```
 
-``22/10/2017-10:37:33 CPU0 Thread#0 Crash dumping is Enabled``
+## Debugging a user application by using GDB
+In this section, we are going to debug an application in Toro that is running as a KVM Qemu guest. The application is complied in a local host and it is executed in the a remote host. The client has Lazarus 2.1.0 with FPC crosscompiled with Linux as the target platform. The host is a Linux Debian 10 with QEMU-KVM installed. The remote host must be set up as is explained [here](https://github.com/torokernel/torokernel). In the following steps, we are first going to setup the IDE, secondly deploy the application in a remote host as a Toro's guest and thirdly debug the application in the remote host by using a remote debugging from the IDE. We are going to use the HelloWorld as example.  
 
-``18/08/2017-09:27:54 CPU0 Thread#272039544 DedicateNetwork: dedicating on CPU0``
+### Step1. Configure Lazarus and Compile the application
+You have to open **HelloWorld.lpi** and configure Lazarus as shown in the picture:
 
-``18/08/2017-09:27:54 CPU0 Thread#272039544 DedicateNetwork: New Driver dedicated to CPU#0``
+[[images/lazarus-remote.png]]
 
-## Debug by using GDB on QEMU
-TODO
+Then, open **Toro.inc** and uncomment the following symbols:
+```bash
+{$DEFINE UseSerialasConsole}
+{$DEFINE UseGDBstub}     
+```
+Also, uncomment line 40 in **HelloWorld.pas** to include the **Gdbstub** unit. Finally, you have to compile the application by doing *Run>Build*. If compilation has been successful, you will find the HelloWorld binary in the HelloWorld directory. You have to copy this binary in the host at the HelloWorld directory. To do this, you can use WinSCP or ssh.
+
+### Step 2. Launch an instance
+You have to launch an instance of the HelloWorld application as a KVM guest. First, comment the lines 56, 57 and 58 of CloudIt.sh to prevent to recompile the kernel. Then, go to HelloWorld directory and execute:
+
+```bash
+../CloudIt.sh HelloWorld "" "-serial tcp::1234,server"
+```
+This is going to launch QEMU and waits until the GDB client connect to the host at port 1234: 
+
+```bash
+QEMU 5.1.0 monitor - type 'help' for more information
+(qemu) qemu-system-x86_64: -serial tcp::1234,server: info: QEMU waiting for connection on: disconnected:tcp:0.0.0.0:1234,server
+```
+
+You can connect any GDB client to that port. In the following, we are going to use Lazarus and GDB in Windows host to set some breakpoints and do step by step execution.
+
+### Step 3. Launch the debugger
+
+First, we are going to set some breakpoints. Let's put a breakpoint in HelloWorld.pas:51. Then, you have to go to *Run>Run* to start the debugging session. When the breakpoint is reached, you are going to see something like that: 
+
+[[images/debug-breakpoint.png]]
+
+Then you can execute the next by either pressing on F8 or clicking on step-over:
+
+[[images/debug-breakpoint2.png]] 
+
+If we continue clicking on step-over, we execute the example step by step until we end in the halt loop.
+
+To stop the execution, just go to *Run>Stop*, and then come back to the terminal and press **ctrl+c** to close QEMU. You can watch a video that explains all the steps to debug the HelloWorld example at [here](https://youtu.be/zwLPotqWDJI).   
+
+## Limitations
+
+- The numbers of breakpoints is limited
+- The execution can be interrupted
