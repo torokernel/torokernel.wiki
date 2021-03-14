@@ -79,5 +79,5 @@ To stop the execution, just go to *Run>Stop*, and then come back to the terminal
 
 ## Limitations
 
-- The numbers of breakpoints is limited
-- The execution can be interrupted
+- Limited number of breakpoints
+- The execution can't be paused
