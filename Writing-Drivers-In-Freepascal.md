@@ -160,7 +160,7 @@ begin
 end;
 ```
 
-The assembler statement modifies the RAX and RDX registers. We need to explicitly tell that these registers will be clobbered so the compiler can save and reload them. Note understand what are the registers that can be clobbered and which must be preserved, check the x64 ABI [here](http://docwiki.embarcadero.com/RADStudio/Sydney/en/Using_Inline_Assembly_Code).
+The assembler statement modifies the RAX and RDX registers. We need to explicitly tell that these registers will be clobbered so the compiler can save and reload them. To understand what registers can be clobbered and which ones must be preserved, check the x64 ABI [here](http://docwiki.embarcadero.com/RADStudio/Sydney/en/Using_Inline_Assembly_Code).
 
 # Notes
 
