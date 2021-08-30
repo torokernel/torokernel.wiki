@@ -53,4 +53,4 @@
 
 ## Comments
 
-Get in touch by emailing to matiasevara@gmail.com
+Get in touch by emailing to torokernel@googlegroups.com
