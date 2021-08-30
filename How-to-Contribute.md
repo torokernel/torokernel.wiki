@@ -7,7 +7,7 @@
 * The issue will be reviewed by one of the maintainer.  
 
 ## Submission by email ##
-* Submit the unit/file you modified by mail as an attachment to the group https://groups.google.com/g/torokernel,
+* Submit the unit/file you modified by mail as an attachment to torokernel@googlegroups.com,
 * Subject of the mail may contain the ticket number if it is a bug fix,
 * Body of the mail MUST explicitly approve that the attachment submitted does not contain any copyrighted content, no code coming from other open source project, the submitter MUST agree to have modified content by its own without copying from external resource,
 * Body of the mail MUST contain the standard ISC license granting all rights of the modifications supplied to the project owner ie: Toro Kernel,
