@@ -85,12 +85,10 @@ The interruption handler shall begin by saving the contents of the registers in 
   pop rbx
   pop rax
   pop rbp
-  db $48
-  db $cf
+  iretq
 end;
 ```
-
-The procedure ends by popping the registers from the stack in the correct order. The interruption handler has to finish by executing the `iretq` instruction which indicates a return from an interruption. Note that this instruction is not correctly compiled by the freepascal compiler so the opcode must be hardcoded (see note 1).
+The procedure ends by popping the registers from the stack in the correct order. The interruption handler has to finish by executing the `iretq` instruction which indicates a return from an interruption.
 
 ## Memory-mapped devices
 
@@ -162,7 +160,7 @@ end;
 
 The assembler statement modifies the RAX and RDX registers. We need to explicitly tell that these registers will be clobbered so the compiler can save and reload them. To understand what registers can be clobbered and which ones must be preserved, check the x64 ABI [here](http://docwiki.embarcadero.com/RADStudio/Sydney/en/Using_Inline_Assembly_Code).
 
-Note that this seems not working in x86 for 32 bits. The compiler just ignores the registers. The register should be stored/restored manually. 
+Note that this seems not working in x86 for 32 and 64 bits. The compiler just ignores the registers. The register should be stored/restored manually. The only registers that needs to be saved are those that are the compiler allows to be clobbered. 
 
 # Notes
 
