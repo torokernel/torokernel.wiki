@@ -126,6 +126,8 @@ end;
 
 The memory barriers for loading **or** storing are implemented by using the `lfence` and `sfence` instructions. The load **and** store have been implemented in issue [#413](https://github.com/torokernel/torokernel/issues/413).
 
+Note that, in x86, cores have an updated version of the memory so communication over shared memory does not require the use of strong memory barrier but only compiler memory barriers. The later is not required in Freepascal since the compiler does not do instruction ordering. 
+
 ## Macros and Inline
 
 In Freepascal, some inlined functions and procedures are ignored by the compiler, e.g., pure assembler procedure. In these cases, it is better to use macros. For example, these are the macros to enable and disable interruptions: 
